@@ -27,7 +27,7 @@ where I lead a team of 4 to 8 developers — architecture, code review, delivery
 | | |
 |---|---|
 | **Languages** | Java 21, TypeScript, JavaScript, SQL, Python |
-| **Back end** | Spring Boot, Spring Security, Spring Data, REST APIs, microservices, Axon / DDD / event-driven |
+| **Back end** | Spring Boot, Spring Security, Spring Data, REST APIs, microservices, DDD / event-driven |
 | **Front end** | Angular 19, RxJS, Ionic, HTML/CSS |
 | **Data** | Oracle, PostgreSQL, MongoDB, data migration & mapping |
 | **Cloud & DevOps** | Azure, AKS, Docker, Kubernetes, GitLab CI/CD, Git |
