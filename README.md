@@ -55,11 +55,9 @@ Trade finance platform (SWIFT messaging, SIRON compliance screening). Developer,
 
 ## Languages
 
-Arabic (native) · French (B2, daily working language) · English (B2) · German (A1)
+Arabic (native) · French — fluent (working and school language) · English (professional working proficiency) · German (A1)
 
 ## Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khalil-frikha-898021233)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:khalil.frikha@outlook.fr)
-
-Open to **full-stack and tech lead roles in Europe** (Luxembourg, Belgium, France, UK).
