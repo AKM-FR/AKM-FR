@@ -1,21 +1,18 @@
-### Hi there, I'm Khalil FRIKHA! 👋
-I'm a 24-year-old Computer Engineering student currently in my 3rd year at ESPRIT. Passionate about technology and its endless possibilities, I'm always eager to explore new realms in the world of computer science.
+### Khalil Frikha
 
-#### 🚀 Quick Overview:
-- 📚 Studying Computer Engineering at ESPRIT, Tunisia.
-- 💻 Currently diving into the fascinating world of software development.
-- 🌐 Exploring the realms of web development and beyond.
-- 🤖 Keen interest in artificial intelligence and machine learning.
+Full Stack Engineer and technical lead at GTI, the IT subsidiary of the
+Attijariwafa Bank group, in Tunis. Five years building production banking
+systems: trade finance over SWIFT, credit risk, and an enterprise HR platform
+I currently lead.
 
-#### 🔧 Technologies & Tools:
-- Languages: C++, Python, JavaScript.
-- Web Technologies: HTML, CSS, React.
-- Tools: Git, VS Code, Docker.
+**Day to day:** Java 21, Spring Boot 3, Angular 19, microservices, Kafka,
+Elasticsearch, PostgreSQL, Oracle
 
-#### 🌱 Learning & Growing:
-I believe in the power of continuous learning. Always up for a challenge, I am constantly honing my skills and exploring new technologies to stay at the forefront of the tech world.
+**Also:** Azure (AKS, Azure Stack HCI), Kubernetes, Docker, Terraform,
+GitLab CI/CD, Keycloak, Camunda
 
-#### 🌍 Connect with Me:
-- 📧 Email: [khalil.frikha@esprit.tn]
+Most of my work lives in private banking repositories, so this profile is
+quieter than my day job. Happy to walk through architecture and code in an
+interview.
 
-Feel free to explore my repositories and don't hesitate to reach out for collaboration or just a friendly chat. Let's build something amazing together! 🚀
+📧 khalil.frikha@outlook.fr · [LinkedIn](https://tn.linkedin.com/in/khalil-frikha-898021233)
